@@ -1,5 +1,5 @@
 {
-"aggiornato": "2026-12-09T22:40:25+00:00",
+"aggiornato": "2026-12-11T00:30:51+00:00",
 "offerte": [
 {
 "citta": "Barcellona",
@@ -492,6 +492,20 @@
 "visto": "2026-12-07T20:56:30+00:00"
 },
 {
+"citta": "Nowy Dwór Mazowiecki",
+"dest": "WMI",
+"paese": "Polonia",
+"dep": "2027-03-27",
+"ret": "2027-03-28",
+"prezzo": 58.0,
+"dep_apt": "CIA",
+"ret_apt": "CIA",
+"durata_min": 135,
+"scali": 0,
+"tipo": "Weekend (Sab-Dom)",
+"visto": "2026-12-11T00:30:51+00:00"
+},
+{
 "citta": "Budapest",
 "dest": "BUD",
 "paese": "Ungheria",
@@ -504,6 +518,20 @@
 "scali": 0,
 "tipo": "Weekend (Ven-Dom)",
 "visto": "2026-11-30T20:27:25+00:00"
+},
+{
+"citta": "Bordeaux",
+"dest": "BOD",
+"paese": "Francia",
+"dep": "2027-03-27",
+"ret": "2027-03-28",
+"prezzo": 59.0,
+"dep_apt": "FCO",
+"ret_apt": "FCO",
+"durata_min": 130,
+"scali": 0,
+"tipo": "Weekend (Sab-Dom)",
+"visto": "2026-12-11T00:30:51+00:00"
 },
 {
 "citta": "Zurigo",
@@ -1276,6 +1304,20 @@
 "visto": "2026-12-08T19:41:49+00:00"
 },
 {
+"citta": "Zurigo",
+"dest": "ZRH",
+"paese": "Svizzera",
+"dep": "2027-03-27",
+"ret": "2027-03-28",
+"prezzo": 70.0,
+"dep_apt": "FCO",
+"ret_apt": "FCO",
+"durata_min": 100,
+"scali": 0,
+"tipo": "Weekend (Sab-Dom)",
+"visto": "2026-12-11T00:30:51+00:00"
+},
+{
 "citta": "Aix-en-Provence",
 "dest": "MRS",
 "paese": "Francia",
@@ -1386,6 +1428,20 @@
 "scali": 0,
 "tipo": "Ponte (Ven-Lun festivo)",
 "visto": "2026-12-08T19:41:49+00:00"
+},
+{
+"citta": "Breslavia",
+"dest": "WRO",
+"paese": "Polonia",
+"dep": "2027-03-27",
+"ret": "2027-03-28",
+"prezzo": 71.0,
+"dep_apt": "CIA",
+"ret_apt": "CIA",
+"durata_min": 125,
+"scali": 0,
+"tipo": "Weekend (Sab-Dom)",
+"visto": "2026-12-11T00:30:51+00:00"
 },
 {
 "citta": "Cracovia",
@@ -1612,6 +1668,20 @@
 "visto": "2026-12-07T20:56:30+00:00"
 },
 {
+"citta": "Bucarest",
+"dest": "OTP",
+"paese": "Romania",
+"dep": "2027-03-27",
+"ret": "2027-03-28",
+"prezzo": 73.0,
+"dep_apt": "CIA",
+"ret_apt": "CIA",
+"durata_min": 125,
+"scali": 0,
+"tipo": "Weekend (Sab-Dom)",
+"visto": "2026-12-11T00:30:51+00:00"
+},
+{
 "citta": "Bratislava",
 "dest": "BTS",
 "paese": "Slovacchia",
@@ -1834,6 +1904,20 @@
 "scali": 0,
 "tipo": "Weekend (Sab-Dom)",
 "visto": "2026-12-09T22:40:25+00:00"
+},
+{
+"citta": "Cracovia",
+"dest": "KRK",
+"paese": "Polonia",
+"dep": "2027-03-27",
+"ret": "2027-03-28",
+"prezzo": 76.0,
+"dep_apt": "FCO",
+"ret_apt": "FCO",
+"durata_min": 130,
+"scali": 0,
+"tipo": "Weekend (Sab-Dom)",
+"visto": "2026-12-11T00:30:51+00:00"
 },
 {
 "citta": "Sofia",
@@ -2074,6 +2158,20 @@
 "visto": "2026-11-30T20:27:25+00:00"
 },
 {
+"citta": "Tirana",
+"dest": "TIA",
+"paese": "Albania",
+"dep": "2027-03-27",
+"ret": "2027-03-28",
+"prezzo": 78.0,
+"dep_apt": "CIA",
+"ret_apt": "CIA",
+"durata_min": 85,
+"scali": 0,
+"tipo": "Weekend (Sab-Dom)",
+"visto": "2026-12-11T00:30:51+00:00"
+},
+{
 "citta": "Atene",
 "dest": "ATH",
 "paese": "Grecia",
@@ -2310,6 +2408,20 @@
 "scali": 0,
 "tipo": "Weekend (Sab-Dom)",
 "visto": "2026-12-09T22:40:25+00:00"
+},
+{
+"citta": "Varsavia",
+"dest": "WAW",
+"paese": "Polonia",
+"dep": "2027-03-27",
+"ret": "2027-03-28",
+"prezzo": 81.0,
+"dep_apt": "FCO",
+"ret_apt": "FCO",
+"durata_min": 145,
+"scali": 0,
+"tipo": "Weekend (Sab-Dom)",
+"visto": "2026-12-11T00:30:51+00:00"
 },
 {
 "citta": "Colonia",
@@ -2704,6 +2816,20 @@
 "visto": "2026-12-09T22:40:25+00:00"
 },
 {
+"citta": "Sofia",
+"dest": "SOF",
+"paese": "Bulgaria",
+"dep": "2027-03-27",
+"ret": "2027-03-28",
+"prezzo": 86.0,
+"dep_apt": "CIA",
+"ret_apt": "CIA",
+"durata_min": 105,
+"scali": 0,
+"tipo": "Weekend (Sab-Dom)",
+"visto": "2026-12-11T00:30:51+00:00"
+},
+{
 "citta": "Amburgo",
 "dest": "HAM",
 "paese": "Germania",
@@ -3054,6 +3180,34 @@
 "visto": "2026-12-09T22:40:25+00:00"
 },
 {
+"citta": "Atene",
+"dest": "ATH",
+"paese": "Grecia",
+"dep": "2027-03-27",
+"ret": "2027-03-28",
+"prezzo": 89.0,
+"dep_apt": "FCO",
+"ret_apt": "FCO",
+"durata_min": 120,
+"scali": 0,
+"tipo": "Weekend (Sab-Dom)",
+"visto": "2026-12-11T00:30:51+00:00"
+},
+{
+"citta": "Poznań",
+"dest": "POZ",
+"paese": "Polonia",
+"dep": "2027-03-27",
+"ret": "2027-03-28",
+"prezzo": 89.0,
+"dep_apt": "CIA",
+"ret_apt": "CIA",
+"durata_min": 130,
+"scali": 0,
+"tipo": "Weekend (Sab-Dom)",
+"visto": "2026-12-11T00:30:51+00:00"
+},
+{
 "citta": "Praga",
 "dest": "PRG",
 "paese": "Cechia",
@@ -3206,6 +3360,20 @@
 "scali": 0,
 "tipo": "Ponte (Ven-Lun festivo)",
 "visto": "2026-12-08T19:41:49+00:00"
+},
+{
+"citta": "Barcellona",
+"dest": "BCN",
+"paese": "Spagna",
+"dep": "2027-03-27",
+"ret": "2027-03-28",
+"prezzo": 91.0,
+"dep_apt": "FCO",
+"ret_apt": "FCO",
+"durata_min": 110,
+"scali": 0,
+"tipo": "Weekend (Sab-Dom)",
+"visto": "2026-12-11T00:30:51+00:00"
 },
 {
 "citta": "Manchester",
@@ -3544,6 +3712,20 @@
 "visto": "2026-12-08T19:41:49+00:00"
 },
 {
+"citta": "Nizza",
+"dest": "NCE",
+"paese": "Francia",
+"dep": "2027-03-27",
+"ret": "2027-03-28",
+"prezzo": 94.0,
+"dep_apt": "FCO",
+"ret_apt": "FCO",
+"durata_min": 80,
+"scali": 0,
+"tipo": "Weekend (Sab-Dom)",
+"visto": "2026-12-11T00:30:51+00:00"
+},
+{
 "citta": "Colonia",
 "dest": "CGN",
 "paese": "Germania",
@@ -3598,6 +3780,20 @@
 "scali": 0,
 "tipo": "Weekend (Sab-Dom)",
 "visto": "2026-12-09T22:40:25+00:00"
+},
+{
+"citta": "Praga",
+"dest": "PRG",
+"paese": "Cechia",
+"dep": "2027-03-27",
+"ret": "2027-03-28",
+"prezzo": 95.0,
+"dep_apt": "CIA",
+"ret_apt": "CIA",
+"durata_min": 110,
+"scali": 0,
+"tipo": "Weekend (Sab-Dom)",
+"visto": "2026-12-11T00:30:51+00:00"
 },
 {
 "citta": "Breslavia",
@@ -4090,6 +4286,48 @@
 "visto": "2026-12-08T19:41:49+00:00"
 },
 {
+"citta": "Londra",
+"dest": "LTN",
+"paese": "Regno Unito",
+"dep": "2027-03-27",
+"ret": "2027-03-28",
+"prezzo": 100.0,
+"dep_apt": "FCO",
+"ret_apt": "FCO",
+"durata_min": 170,
+"scali": 0,
+"tipo": "Weekend (Sab-Dom)",
+"visto": "2026-12-11T00:30:51+00:00"
+},
+{
+"citta": "Chișinău",
+"dest": "RMO",
+"paese": "Moldavia",
+"dep": "2027-03-27",
+"ret": "2027-03-28",
+"prezzo": 100.0,
+"dep_apt": "FCO",
+"ret_apt": "FCO",
+"durata_min": 150,
+"scali": 0,
+"tipo": "Weekend (Sab-Dom)",
+"visto": "2026-12-11T00:30:51+00:00"
+},
+{
+"citta": "Cagliari",
+"dest": "CAG",
+"paese": "Italia",
+"dep": "2027-03-27",
+"ret": "2027-03-28",
+"prezzo": 100.0,
+"dep_apt": "CIA",
+"ret_apt": "CIA",
+"durata_min": 65,
+"scali": 0,
+"tipo": "Weekend (Sab-Dom)",
+"visto": "2026-12-11T00:30:51+00:00"
+},
+{
 "citta": "Milano",
 "dest": "LIN",
 "paese": "Italia",
@@ -4186,6 +4424,20 @@
 "scali": 0,
 "tipo": "Weekend (Sab-Dom)",
 "visto": "2026-12-07T20:56:30+00:00"
+},
+{
+"citta": "Cracovia",
+"dest": "KRK",
+"paese": "Polonia",
+"dep": "2027-03-27",
+"ret": "2027-03-28",
+"prezzo": 101.0,
+"dep_apt": "CIA",
+"ret_apt": "CIA",
+"durata_min": 120,
+"scali": 0,
+"tipo": "Weekend (Sab-Dom)",
+"visto": "2026-12-11T00:30:51+00:00"
 },
 {
 "citta": "Chișinău",
@@ -4312,6 +4564,34 @@
 "scali": 0,
 "tipo": "Weekend (Sab-Dom)",
 "visto": "2026-12-09T22:40:25+00:00"
+},
+{
+"citta": "Parigi",
+"dest": "ORY",
+"paese": "Francia",
+"dep": "2027-03-27",
+"ret": "2027-03-28",
+"prezzo": 102.0,
+"dep_apt": "FCO",
+"ret_apt": "FCO",
+"durata_min": 135,
+"scali": 0,
+"tipo": "Weekend (Sab-Dom)",
+"visto": "2026-12-11T00:30:51+00:00"
+},
+{
+"citta": "Francoforte sul Meno",
+"dest": "FRA",
+"paese": "Germania",
+"dep": "2027-03-27",
+"ret": "2027-03-28",
+"prezzo": 102.0,
+"dep_apt": "FCO",
+"ret_apt": "FCO",
+"durata_min": 120,
+"scali": 0,
+"tipo": "Weekend (Sab-Dom)",
+"visto": "2026-12-11T00:30:51+00:00"
 },
 {
 "citta": "Zurigo",
@@ -4555,6 +4835,34 @@
 "citta": "Vienna",
 "dest": "VIE",
 "paese": "Austria",
+"dep": "2027-03-27",
+"ret": "2027-03-28",
+"prezzo": 104.0,
+"dep_apt": "FCO",
+"ret_apt": "FCO",
+"durata_min": 100,
+"scali": 0,
+"tipo": "Weekend (Sab-Dom)",
+"visto": "2026-12-11T00:30:51+00:00"
+},
+{
+"citta": "Valencia",
+"dest": "VLC",
+"paese": "Spagna",
+"dep": "2027-03-27",
+"ret": "2027-03-28",
+"prezzo": 104.0,
+"dep_apt": "FCO",
+"ret_apt": "FCO",
+"durata_min": 125,
+"scali": 0,
+"tipo": "Weekend (Sab-Dom)",
+"visto": "2026-12-11T00:30:51+00:00"
+},
+{
+"citta": "Vienna",
+"dest": "VIE",
+"paese": "Austria",
 "dep": "2027-02-12",
 "ret": "2027-02-15",
 "prezzo": 105.0,
@@ -4620,6 +4928,20 @@
 "scali": 0,
 "tipo": "Ponte (Ven-Lun festivo)",
 "visto": "2026-12-08T19:41:49+00:00"
+},
+{
+"citta": "Bratislava",
+"dest": "BTS",
+"paese": "Slovacchia",
+"dep": "2027-03-27",
+"ret": "2027-03-28",
+"prezzo": 105.0,
+"dep_apt": "CIA",
+"ret_apt": "CIA",
+"durata_min": 95,
+"scali": 0,
+"tipo": "Weekend (Sab-Dom)",
+"visto": "2026-12-11T00:30:51+00:00"
 },
 {
 "citta": "Bratislava",
@@ -4818,20 +5140,6 @@
 "visto": "2026-12-08T19:41:49+00:00"
 },
 {
-"citta": "Budapest",
-"dest": "BUD",
-"paese": "Ungheria",
-"dep": "2027-01-01",
-"ret": "2027-01-03",
-"prezzo": 109.0,
-"dep_apt": "CIA",
-"ret_apt": "CIA",
-"durata_min": 100,
-"scali": 0,
-"tipo": "Ponte (Ven festivo)",
-"visto": "2026-12-09T22:40:25+00:00"
-},
-{
 "citta": "Preston",
 "dest": "MAN",
 "paese": "Regno Unito",
@@ -4900,20 +5208,6 @@
 "scali": 0,
 "tipo": "Weekend (Sab-Dom)",
 "visto": "2026-12-05T16:29:49+00:00"
-},
-{
-"citta": "Cagliari",
-"dest": "CAG",
-"paese": "Italia",
-"dep": "2027-01-01",
-"ret": "2027-01-03",
-"prezzo": 110.0,
-"dep_apt": "CIA",
-"ret_apt": "CIA",
-"durata_min": 65,
-"scali": 0,
-"tipo": "Ponte (Ven festivo)",
-"visto": "2026-12-09T22:40:25+00:00"
 },
 {
 "citta": "Bordeaux",
@@ -5028,6 +5322,20 @@
 "visto": "2026-12-08T19:41:49+00:00"
 },
 {
+"citta": "Praga",
+"dest": "PRG",
+"paese": "Cechia",
+"dep": "2027-03-27",
+"ret": "2027-03-28",
+"prezzo": 112.0,
+"dep_apt": "FCO",
+"ret_apt": "FCO",
+"durata_min": 115,
+"scali": 0,
+"tipo": "Weekend (Sab-Dom)",
+"visto": "2026-12-11T00:30:51+00:00"
+},
+{
 "citta": "Londra",
 "dest": "LTN",
 "paese": "Regno Unito",
@@ -5068,6 +5376,20 @@
 "scali": 0,
 "tipo": "Weekend (Ven-Dom)",
 "visto": "2026-12-06T16:30:58+00:00"
+},
+{
+"citta": "Preston",
+"dest": "MAN",
+"paese": "Regno Unito",
+"dep": "2027-03-27",
+"ret": "2027-03-28",
+"prezzo": 113.0,
+"dep_apt": "CIA",
+"ret_apt": "CIA",
+"durata_min": 170,
+"scali": 0,
+"tipo": "Weekend (Sab-Dom)",
+"visto": "2026-12-11T00:30:51+00:00"
 },
 {
 "citta": "Aix-en-Provence",
@@ -5182,6 +5504,34 @@
 "visto": "2026-11-27T17:35:56+00:00"
 },
 {
+"citta": "Budapest",
+"dest": "BUD",
+"paese": "Ungheria",
+"dep": "2027-03-27",
+"ret": "2027-03-28",
+"prezzo": 116.0,
+"dep_apt": "FCO",
+"ret_apt": "FCO",
+"durata_min": 110,
+"scali": 0,
+"tipo": "Weekend (Sab-Dom)",
+"visto": "2026-12-11T00:30:51+00:00"
+},
+{
+"citta": "Monaco di Baviera",
+"dest": "MUC",
+"paese": "Germania",
+"dep": "2027-03-27",
+"ret": "2027-03-28",
+"prezzo": 116.0,
+"dep_apt": "FCO",
+"ret_apt": "FCO",
+"durata_min": 105,
+"scali": 0,
+"tipo": "Weekend (Sab-Dom)",
+"visto": "2026-12-11T00:30:51+00:00"
+},
+{
 "citta": "Madrid",
 "dest": "MAD",
 "paese": "Spagna",
@@ -5194,6 +5544,20 @@
 "scali": 0,
 "tipo": "Ponte (Ven festivo)",
 "visto": "2026-12-07T20:56:30+00:00"
+},
+{
+"citta": "Cagliari",
+"dest": "CAG",
+"paese": "Italia",
+"dep": "2027-01-01",
+"ret": "2027-01-03",
+"prezzo": 117.0,
+"dep_apt": "CIA",
+"ret_apt": "CIA",
+"durata_min": 65,
+"scali": 0,
+"tipo": "Ponte (Ven festivo)",
+"visto": "2026-12-11T00:30:51+00:00"
 },
 {
 "citta": "Parigi",
@@ -5462,6 +5826,20 @@
 "visto": "2026-11-30T20:27:25+00:00"
 },
 {
+"citta": "Madrid",
+"dest": "MAD",
+"paese": "Spagna",
+"dep": "2027-03-27",
+"ret": "2027-03-28",
+"prezzo": 122.0,
+"dep_apt": "FCO",
+"ret_apt": "FCO",
+"durata_min": 160,
+"scali": 0,
+"tipo": "Weekend (Sab-Dom)",
+"visto": "2026-12-11T00:30:51+00:00"
+},
+{
 "citta": "Milano",
 "dest": "LIN",
 "paese": "Italia",
@@ -5529,7 +5907,7 @@
 "durata_min": 70,
 "scali": 0,
 "tipo": "Ponte (Ven festivo)",
-"visto": "2026-12-09T22:40:25+00:00"
+"visto": "2026-12-11T00:30:51+00:00"
 },
 {
 "citta": "Breslavia",
@@ -5616,6 +5994,20 @@
 "visto": "2026-12-08T19:41:49+00:00"
 },
 {
+"citta": "Milano",
+"dest": "LIN",
+"paese": "Italia",
+"dep": "2027-03-27",
+"ret": "2027-03-28",
+"prezzo": 124.0,
+"dep_apt": "FCO",
+"ret_apt": "FCO",
+"durata_min": 70,
+"scali": 0,
+"tipo": "Weekend (Sab-Dom)",
+"visto": "2026-12-11T00:30:51+00:00"
+},
+{
 "citta": "Regione di Bruxelles-Capitale",
 "dest": "CRL",
 "paese": "Belgio",
@@ -5700,6 +6092,20 @@
 "visto": "2026-12-08T19:41:49+00:00"
 },
 {
+"citta": "Budapest",
+"dest": "BUD",
+"paese": "Ungheria",
+"dep": "2027-03-27",
+"ret": "2027-03-28",
+"prezzo": 126.0,
+"dep_apt": "CIA",
+"ret_apt": "CIA",
+"durata_min": 100,
+"scali": 0,
+"tipo": "Weekend (Sab-Dom)",
+"visto": "2026-12-11T00:30:51+00:00"
+},
+{
 "citta": "Barcellona",
 "dest": "BCN",
 "paese": "Spagna",
@@ -5740,6 +6146,20 @@
 "scali": 0,
 "tipo": "Weekend (Sab-Dom)",
 "visto": "2026-12-03T09:18:37+00:00"
+},
+{
+"citta": "Spalato",
+"dest": "SPU",
+"paese": "Croazia",
+"dep": "2027-03-27",
+"ret": "2027-03-28",
+"prezzo": 128.0,
+"dep_apt": "FCO",
+"ret_apt": "FCO",
+"durata_min": 65,
+"scali": 0,
+"tipo": "Weekend (Sab-Dom)",
+"visto": "2026-12-11T00:30:51+00:00"
 },
 {
 "citta": "Cork",
@@ -5894,6 +6314,20 @@
 "scali": 1,
 "tipo": "Weekend lungo (Ven-Lun)",
 "visto": "2026-12-04T16:15:32+00:00"
+},
+{
+"citta": "Budapest",
+"dest": "BUD",
+"paese": "Ungheria",
+"dep": "2027-01-01",
+"ret": "2027-01-03",
+"prezzo": 134.0,
+"dep_apt": "CIA",
+"ret_apt": "CIA",
+"durata_min": 100,
+"scali": 0,
+"tipo": "Ponte (Ven festivo)",
+"visto": "2026-12-11T00:30:51+00:00"
 },
 {
 "citta": "Lisbona",
@@ -6064,6 +6498,20 @@
 "visto": "2026-12-07T20:56:30+00:00"
 },
 {
+"citta": "Ragusa",
+"dest": "DBV",
+"paese": "Croazia",
+"dep": "2027-03-27",
+"ret": "2027-03-28",
+"prezzo": 140.0,
+"dep_apt": "FCO",
+"ret_apt": "FCO",
+"durata_min": 795,
+"scali": 1,
+"tipo": "Weekend (Sab-Dom)",
+"visto": "2026-12-11T00:30:51+00:00"
+},
+{
 "citta": "Poznań",
 "dest": "POZ",
 "paese": "Polonia",
@@ -6120,20 +6568,6 @@
 "visto": "2026-12-05T16:29:49+00:00"
 },
 {
-"citta": "Venezia",
-"dest": "VCE",
-"paese": "Italia",
-"dep": "2027-01-01",
-"ret": "2027-01-03",
-"prezzo": 143.0,
-"dep_apt": "FCO",
-"ret_apt": "FCO",
-"durata_min": 75,
-"scali": 0,
-"tipo": "Ponte (Ven festivo)",
-"visto": "2026-12-09T22:40:25+00:00"
-},
-{
 "citta": "Chișinău",
 "dest": "RMO",
 "paese": "Moldavia",
@@ -6145,7 +6579,7 @@
 "durata_min": 150,
 "scali": 0,
 "tipo": "Ponte (Ven festivo)",
-"visto": "2026-12-09T22:40:25+00:00"
+"visto": "2026-12-11T00:30:51+00:00"
 },
 {
 "citta": "Venezia",
@@ -6635,7 +7069,7 @@
 "durata_min": 100,
 "scali": 0,
 "tipo": "Ponte (Ven festivo)",
-"visto": "2026-12-09T22:40:25+00:00"
+"visto": "2026-12-11T00:30:51+00:00"
 },
 {
 "citta": "Firenze",
@@ -6649,21 +7083,7 @@
 "durata_min": 55,
 "scali": 0,
 "tipo": "Ponte (Ven festivo)",
-"visto": "2026-12-09T22:40:25+00:00"
-},
-{
-"citta": "Cracovia",
-"dest": "KRK",
-"paese": "Polonia",
-"dep": "2027-01-01",
-"ret": "2027-01-03",
-"prezzo": 150.0,
-"dep_apt": "FCO",
-"ret_apt": "FCO",
-"durata_min": 130,
-"scali": 0,
-"tipo": "Ponte (Ven festivo)",
-"visto": "2026-12-09T22:40:25+00:00"
+"visto": "2026-12-11T00:30:51+00:00"
 },
 {
 "citta": "Firenze",
@@ -6764,6 +7184,20 @@
 "visto": "2026-12-05T16:29:49+00:00"
 },
 {
+"citta": "Lisbona",
+"dest": "LIS",
+"paese": "Portogallo",
+"dep": "2027-03-27",
+"ret": "2027-03-28",
+"prezzo": 150.0,
+"dep_apt": "FCO",
+"ret_apt": "FCO",
+"durata_min": 200,
+"scali": 0,
+"tipo": "Weekend (Sab-Dom)",
+"visto": "2026-12-11T00:30:51+00:00"
+},
+{
 "citta": "Zurigo",
 "dest": "ZRH",
 "paese": "Svizzera",
@@ -6818,6 +7252,20 @@
 "scali": 0,
 "tipo": "Ponte (Ven-Lun festivo)",
 "visto": "2026-12-08T19:41:49+00:00"
+},
+{
+"citta": "Dublino",
+"dest": "DUB",
+"paese": "Irlanda",
+"dep": "2027-03-27",
+"ret": "2027-03-28",
+"prezzo": 151.0,
+"dep_apt": "FCO",
+"ret_apt": "FCO",
+"durata_min": 195,
+"scali": 0,
+"tipo": "Weekend (Sab-Dom)",
+"visto": "2026-12-11T00:30:51+00:00"
 },
 {
 "citta": "Istanbul",
@@ -6876,18 +7324,18 @@
 "visto": "2026-12-08T19:41:49+00:00"
 },
 {
-"citta": "Varsavia",
-"dest": "WAW",
-"paese": "Polonia",
-"dep": "2027-01-01",
-"ret": "2027-01-03",
-"prezzo": 156.0,
-"dep_apt": "FCO",
-"ret_apt": "FCO",
-"durata_min": 145,
+"citta": "Londra",
+"dest": "STN",
+"paese": "Regno Unito",
+"dep": "2027-03-27",
+"ret": "2027-03-28",
+"prezzo": 155.0,
+"dep_apt": "CIA",
+"ret_apt": "CIA",
+"durata_min": 160,
 "scali": 0,
-"tipo": "Ponte (Ven festivo)",
-"visto": "2026-12-09T22:40:25+00:00"
+"tipo": "Weekend (Sab-Dom)",
+"visto": "2026-12-11T00:30:51+00:00"
 },
 {
 "citta": "Lubiana",
@@ -6946,18 +7394,18 @@
 "visto": "2026-11-30T20:27:25+00:00"
 },
 {
-"citta": "Tirana",
-"dest": "TIA",
-"paese": "Albania",
+"citta": "Venezia",
+"dest": "VCE",
+"paese": "Italia",
 "dep": "2027-01-01",
 "ret": "2027-01-03",
 "prezzo": 158.0,
-"dep_apt": "CIA",
-"ret_apt": "CIA",
-"durata_min": 85,
+"dep_apt": "FCO",
+"ret_apt": "FCO",
+"durata_min": 75,
 "scali": 0,
 "tipo": "Ponte (Ven festivo)",
-"visto": "2026-12-09T22:40:25+00:00"
+"visto": "2026-12-11T00:30:51+00:00"
 },
 {
 "citta": "Francoforte sul Meno",
@@ -6972,6 +7420,20 @@
 "scali": 0,
 "tipo": "Weekend (Sab-Dom)",
 "visto": "2026-12-05T16:29:49+00:00"
+},
+{
+"citta": "Nowy Dwór Mazowiecki",
+"dest": "WMI",
+"paese": "Polonia",
+"dep": "2027-01-01",
+"ret": "2027-01-03",
+"prezzo": 162.0,
+"dep_apt": "CIA",
+"ret_apt": "CIA",
+"durata_min": 135,
+"scali": 0,
+"tipo": "Ponte (Ven festivo)",
+"visto": "2026-12-11T00:30:51+00:00"
 },
 {
 "citta": "Faro",
@@ -7016,34 +7478,6 @@
 "visto": "2026-12-07T20:56:30+00:00"
 },
 {
-"citta": "Poznań",
-"dest": "POZ",
-"paese": "Polonia",
-"dep": "2027-01-01",
-"ret": "2027-01-03",
-"prezzo": 163.0,
-"dep_apt": "CIA",
-"ret_apt": "CIA",
-"durata_min": 130,
-"scali": 0,
-"tipo": "Ponte (Ven festivo)",
-"visto": "2026-12-09T22:40:25+00:00"
-},
-{
-"citta": "Breslavia",
-"dest": "WRO",
-"paese": "Polonia",
-"dep": "2027-01-01",
-"ret": "2027-01-03",
-"prezzo": 163.0,
-"dep_apt": "CIA",
-"ret_apt": "CIA",
-"durata_min": 125,
-"scali": 0,
-"tipo": "Ponte (Ven festivo)",
-"visto": "2026-12-09T22:40:25+00:00"
-},
-{
 "citta": "Budapest",
 "dest": "BUD",
 "paese": "Ungheria",
@@ -7056,6 +7490,20 @@
 "scali": 0,
 "tipo": "Ponte (Ven-Lun festivo)",
 "visto": "2026-12-08T19:41:49+00:00"
+},
+{
+"citta": "Varsavia",
+"dest": "WAW",
+"paese": "Polonia",
+"dep": "2027-01-01",
+"ret": "2027-01-03",
+"prezzo": 164.0,
+"dep_apt": "FCO",
+"ret_apt": "FCO",
+"durata_min": 145,
+"scali": 0,
+"tipo": "Ponte (Ven festivo)",
+"visto": "2026-12-11T00:30:51+00:00"
 },
 {
 "citta": "Berlino",
@@ -7170,6 +7618,20 @@
 "visto": "2026-12-08T19:41:49+00:00"
 },
 {
+"citta": "Poznań",
+"dest": "POZ",
+"paese": "Polonia",
+"dep": "2027-01-01",
+"ret": "2027-01-03",
+"prezzo": 166.0,
+"dep_apt": "CIA",
+"ret_apt": "CIA",
+"durata_min": 130,
+"scali": 0,
+"tipo": "Ponte (Ven festivo)",
+"visto": "2026-12-11T00:30:51+00:00"
+},
+{
 "citta": "Spalato",
 "dest": "SPU",
 "paese": "Croazia",
@@ -7212,18 +7674,18 @@
 "visto": "2026-12-07T20:56:30+00:00"
 },
 {
-"citta": "Budapest",
-"dest": "BUD",
-"paese": "Ungheria",
+"citta": "Breslavia",
+"dest": "WRO",
+"paese": "Polonia",
 "dep": "2027-01-01",
 "ret": "2027-01-03",
 "prezzo": 170.0,
-"dep_apt": "FCO",
-"ret_apt": "FCO",
-"durata_min": 110,
+"dep_apt": "CIA",
+"ret_apt": "CIA",
+"durata_min": 125,
 "scali": 0,
 "tipo": "Ponte (Ven festivo)",
-"visto": "2026-12-09T22:40:25+00:00"
+"visto": "2026-12-11T00:30:51+00:00"
 },
 {
 "citta": "Spalato",
@@ -7240,6 +7702,20 @@
 "visto": "2026-12-09T22:40:25+00:00"
 },
 {
+"citta": "Barcellona",
+"dest": "BCN",
+"paese": "Spagna",
+"dep": "2027-01-01",
+"ret": "2027-01-03",
+"prezzo": 171.0,
+"dep_apt": "FCO",
+"ret_apt": "FCO",
+"durata_min": 110,
+"scali": 0,
+"tipo": "Ponte (Ven festivo)",
+"visto": "2026-12-11T00:30:51+00:00"
+},
+{
 "citta": "Ragusa",
 "dest": "DBV",
 "paese": "Croazia",
@@ -7252,6 +7728,20 @@
 "scali": 2,
 "tipo": "Weekend (Ven-Dom)",
 "visto": "2026-12-08T19:41:49+00:00"
+},
+{
+"citta": "Siviglia",
+"dest": "SVQ",
+"paese": "Spagna",
+"dep": "2027-03-27",
+"ret": "2027-03-28",
+"prezzo": 171.0,
+"dep_apt": "FCO",
+"ret_apt": "FCO",
+"durata_min": 170,
+"scali": 0,
+"tipo": "Weekend (Sab-Dom)",
+"visto": "2026-12-11T00:30:51+00:00"
 },
 {
 "citta": "Istanbul",
@@ -7310,6 +7800,20 @@
 "visto": "2026-12-06T16:30:58+00:00"
 },
 {
+"citta": "Venezia",
+"dest": "VCE",
+"paese": "Italia",
+"dep": "2027-03-27",
+"ret": "2027-03-28",
+"prezzo": 172.0,
+"dep_apt": "FCO",
+"ret_apt": "FCO",
+"durata_min": 70,
+"scali": 0,
+"tipo": "Weekend (Sab-Dom)",
+"visto": "2026-12-11T00:30:51+00:00"
+},
+{
 "citta": "Marsiglia",
 "dest": "MRS",
 "paese": "Francia",
@@ -7324,32 +7828,18 @@
 "visto": "2026-12-07T20:56:30+00:00"
 },
 {
-"citta": "Bucarest",
-"dest": "OTP",
-"paese": "Romania",
-"dep": "2027-01-01",
-"ret": "2027-01-03",
-"prezzo": 174.0,
-"dep_apt": "CIA",
-"ret_apt": "CIA",
-"durata_min": 125,
-"scali": 0,
-"tipo": "Ponte (Ven festivo)",
-"visto": "2026-12-09T22:40:25+00:00"
-},
-{
-"citta": "Nowy Dwór Mazowiecki",
-"dest": "WMI",
-"paese": "Polonia",
+"citta": "Tirana",
+"dest": "TIA",
+"paese": "Albania",
 "dep": "2027-01-01",
 "ret": "2027-01-03",
 "prezzo": 175.0,
 "dep_apt": "CIA",
 "ret_apt": "CIA",
-"durata_min": 135,
+"durata_min": 85,
 "scali": 0,
 "tipo": "Ponte (Ven festivo)",
-"visto": "2026-12-09T22:40:25+00:00"
+"visto": "2026-12-11T00:30:51+00:00"
 },
 {
 "citta": "Napoli",
@@ -7363,7 +7853,7 @@
 "durata_min": 60,
 "scali": 0,
 "tipo": "Ponte (Ven festivo)",
-"visto": "2026-12-09T22:40:25+00:00"
+"visto": "2026-12-11T00:30:51+00:00"
 },
 {
 "citta": "Spalato",
@@ -7422,20 +7912,6 @@
 "visto": "2026-11-29T16:26:36+00:00"
 },
 {
-"citta": "Cracovia",
-"dest": "KRK",
-"paese": "Polonia",
-"dep": "2027-01-01",
-"ret": "2027-01-03",
-"prezzo": 179.0,
-"dep_apt": "CIA",
-"ret_apt": "CIA",
-"durata_min": 120,
-"scali": 0,
-"tipo": "Ponte (Ven festivo)",
-"visto": "2026-12-09T22:40:25+00:00"
-},
-{
 "citta": "Marsiglia",
 "dest": "MRS",
 "paese": "Francia",
@@ -7478,18 +7954,32 @@
 "visto": "2026-12-07T20:56:30+00:00"
 },
 {
-"citta": "Praga",
-"dest": "PRG",
-"paese": "Cechia",
+"citta": "Cracovia",
+"dest": "KRK",
+"paese": "Polonia",
 "dep": "2027-01-01",
 "ret": "2027-01-03",
 "prezzo": 180.0,
 "dep_apt": "FCO",
 "ret_apt": "FCO",
-"durata_min": 115,
+"durata_min": 130,
 "scali": 0,
 "tipo": "Ponte (Ven festivo)",
-"visto": "2026-12-09T22:40:25+00:00"
+"visto": "2026-12-11T00:30:51+00:00"
+},
+{
+"citta": "Budapest",
+"dest": "BUD",
+"paese": "Ungheria",
+"dep": "2027-01-01",
+"ret": "2027-01-03",
+"prezzo": 180.0,
+"dep_apt": "FCO",
+"ret_apt": "FCO",
+"durata_min": 110,
+"scali": 0,
+"tipo": "Ponte (Ven festivo)",
+"visto": "2026-12-11T00:30:51+00:00"
 },
 {
 "citta": "Milano",
@@ -7504,6 +7994,20 @@
 "scali": 0,
 "tipo": "Ponte (Ven festivo)",
 "visto": "2026-12-07T20:56:30+00:00"
+},
+{
+"citta": "Praga",
+"dest": "PRG",
+"paese": "Cechia",
+"dep": "2027-01-01",
+"ret": "2027-01-03",
+"prezzo": 182.0,
+"dep_apt": "CIA",
+"ret_apt": "CIA",
+"durata_min": 110,
+"scali": 0,
+"tipo": "Ponte (Ven festivo)",
+"visto": "2026-12-11T00:30:51+00:00"
 },
 {
 "citta": "Marsiglia",
@@ -7548,6 +8052,20 @@
 "visto": "2026-12-07T20:56:30+00:00"
 },
 {
+"citta": "Sofia",
+"dest": "SOF",
+"paese": "Bulgaria",
+"dep": "2027-01-01",
+"ret": "2027-01-03",
+"prezzo": 183.0,
+"dep_apt": "CIA",
+"ret_apt": "CIA",
+"durata_min": 105,
+"scali": 0,
+"tipo": "Ponte (Ven festivo)",
+"visto": "2026-12-11T00:30:51+00:00"
+},
+{
 "citta": "Spalato",
 "dest": "SPU",
 "paese": "Croazia",
@@ -7588,20 +8106,6 @@
 "scali": 1,
 "tipo": "Ponte (Ven festivo)",
 "visto": "2026-12-07T20:56:30+00:00"
-},
-{
-"citta": "Barcellona",
-"dest": "BCN",
-"paese": "Spagna",
-"dep": "2027-01-01",
-"ret": "2027-01-03",
-"prezzo": 184.0,
-"dep_apt": "FCO",
-"ret_apt": "FCO",
-"durata_min": 110,
-"scali": 0,
-"tipo": "Ponte (Ven festivo)",
-"visto": "2026-12-09T22:40:25+00:00"
 },
 {
 "citta": "Marsiglia",
@@ -7702,6 +8206,20 @@
 "visto": "2026-12-09T22:40:25+00:00"
 },
 {
+"citta": "Cracovia",
+"dest": "KRK",
+"paese": "Polonia",
+"dep": "2027-01-01",
+"ret": "2027-01-03",
+"prezzo": 188.0,
+"dep_apt": "CIA",
+"ret_apt": "CIA",
+"durata_min": 120,
+"scali": 0,
+"tipo": "Ponte (Ven festivo)",
+"visto": "2026-12-11T00:30:51+00:00"
+},
+{
 "citta": "Mykonos",
 "dest": "JMK",
 "paese": "Grecia",
@@ -7744,6 +8262,20 @@
 "visto": "2026-12-07T20:56:30+00:00"
 },
 {
+"citta": "Porto",
+"dest": "OPO",
+"paese": "Portogallo",
+"dep": "2027-03-27",
+"ret": "2027-03-28",
+"prezzo": 188.0,
+"dep_apt": "FCO",
+"ret_apt": "FCO",
+"durata_min": 180,
+"scali": 0,
+"tipo": "Weekend (Sab-Dom)",
+"visto": "2026-12-11T00:30:51+00:00"
+},
+{
 "citta": "Lubiana",
 "dest": "LJU",
 "paese": "Slovenia",
@@ -7756,20 +8288,6 @@
 "scali": 1,
 "tipo": "Ponte (Ven festivo)",
 "visto": "2026-12-07T20:56:30+00:00"
-},
-{
-"citta": "Valencia",
-"dest": "VLC",
-"paese": "Spagna",
-"dep": "2027-01-01",
-"ret": "2027-01-03",
-"prezzo": 189.0,
-"dep_apt": "FCO",
-"ret_apt": "FCO",
-"durata_min": 125,
-"scali": 0,
-"tipo": "Ponte (Ven festivo)",
-"visto": "2026-12-09T22:40:25+00:00"
 },
 {
 "citta": "Santorini",
@@ -7926,6 +8444,20 @@
 "visto": "2026-12-05T16:29:49+00:00"
 },
 {
+"citta": "Berlino",
+"dest": "BER",
+"paese": "Germania",
+"dep": "2027-03-27",
+"ret": "2027-03-28",
+"prezzo": 191.0,
+"dep_apt": "FCO",
+"ret_apt": "FCO",
+"durata_min": 130,
+"scali": 0,
+"tipo": "Weekend (Sab-Dom)",
+"visto": "2026-12-11T00:30:51+00:00"
+},
+{
 "citta": "Amsterdam",
 "dest": "AMS",
 "paese": "Paesi Bassi",
@@ -7938,6 +8470,20 @@
 "scali": 0,
 "tipo": "Weekend (Sab-Dom)",
 "visto": "2026-12-05T16:29:49+00:00"
+},
+{
+"citta": "Madrid",
+"dest": "MAD",
+"paese": "Spagna",
+"dep": "2027-01-01",
+"ret": "2027-01-03",
+"prezzo": 192.0,
+"dep_apt": "FCO",
+"ret_apt": "FCO",
+"durata_min": 155,
+"scali": 0,
+"tipo": "Ponte (Ven festivo)",
+"visto": "2026-12-11T00:30:51+00:00"
 },
 {
 "citta": "Amsterdam",
@@ -7954,6 +8500,20 @@
 "visto": "2026-12-02T04:50:45+00:00"
 },
 {
+"citta": "Manchester",
+"dest": "MAN",
+"paese": "Regno Unito",
+"dep": "2027-03-27",
+"ret": "2027-03-28",
+"prezzo": 192.0,
+"dep_apt": "FCO",
+"ret_apt": "FCO",
+"durata_min": 770,
+"scali": 1,
+"tipo": "Weekend (Sab-Dom)",
+"visto": "2026-12-11T00:30:51+00:00"
+},
+{
 "citta": "Faro",
 "dest": "FAO",
 "paese": "Portogallo",
@@ -7968,20 +8528,6 @@
 "visto": "2026-12-03T09:18:37+00:00"
 },
 {
-"citta": "Porto",
-"dest": "OPO",
-"paese": "Portogallo",
-"dep": "2027-01-01",
-"ret": "2027-01-03",
-"prezzo": 194.0,
-"dep_apt": "FCO",
-"ret_apt": "FCO",
-"durata_min": 180,
-"scali": 0,
-"tipo": "Ponte (Ven festivo)",
-"visto": "2026-12-06T16:30:58+00:00"
-},
-{
 "citta": "Amsterdam",
 "dest": "AMS",
 "paese": "Paesi Bassi",
@@ -7994,34 +8540,6 @@
 "scali": 0,
 "tipo": "Weekend (Sab-Dom)",
 "visto": "2026-12-03T09:18:37+00:00"
-},
-{
-"citta": "Madrid",
-"dest": "MAD",
-"paese": "Spagna",
-"dep": "2027-01-01",
-"ret": "2027-01-03",
-"prezzo": 195.0,
-"dep_apt": "FCO",
-"ret_apt": "FCO",
-"durata_min": 155,
-"scali": 0,
-"tipo": "Ponte (Ven festivo)",
-"visto": "2026-12-09T22:40:25+00:00"
-},
-{
-"citta": "Sofia",
-"dest": "SOF",
-"paese": "Bulgaria",
-"dep": "2027-01-01",
-"ret": "2027-01-03",
-"prezzo": 195.0,
-"dep_apt": "CIA",
-"ret_apt": "CIA",
-"durata_min": 105,
-"scali": 0,
-"tipo": "Ponte (Ven festivo)",
-"visto": "2026-12-09T22:40:25+00:00"
 },
 {
 "citta": "Istanbul",
@@ -8078,6 +8596,20 @@
 "scali": 1,
 "tipo": "Weekend (Ven-Dom)",
 "visto": "2026-11-30T20:27:25+00:00"
+},
+{
+"citta": "Praga",
+"dest": "PRG",
+"paese": "Cechia",
+"dep": "2027-01-01",
+"ret": "2027-01-03",
+"prezzo": 200.0,
+"dep_apt": "FCO",
+"ret_apt": "FCO",
+"durata_min": 115,
+"scali": 0,
+"tipo": "Ponte (Ven festivo)",
+"visto": "2026-12-11T00:30:51+00:00"
 },
 {
 "citta": "Amsterdam",
@@ -8164,34 +8696,6 @@
 "visto": "2026-12-07T20:56:30+00:00"
 },
 {
-"citta": "Bratislava",
-"dest": "BTS",
-"paese": "Slovacchia",
-"dep": "2027-01-01",
-"ret": "2027-01-03",
-"prezzo": 202.0,
-"dep_apt": "CIA",
-"ret_apt": "CIA",
-"durata_min": 95,
-"scali": 0,
-"tipo": "Ponte (Ven festivo)",
-"visto": "2026-12-09T22:40:25+00:00"
-},
-{
-"citta": "Londra",
-"dest": "STN",
-"paese": "Regno Unito",
-"dep": "2027-01-01",
-"ret": "2027-01-03",
-"prezzo": 202.0,
-"dep_apt": "CIA",
-"ret_apt": "CIA",
-"durata_min": 160,
-"scali": 0,
-"tipo": "Ponte (Ven festivo)",
-"visto": "2026-12-09T22:40:25+00:00"
-},
-{
 "citta": "Manchester",
 "dest": "MAN",
 "paese": "Regno Unito",
@@ -8232,6 +8736,20 @@
 "scali": 0,
 "tipo": "Ponte (Ven festivo)",
 "visto": "2026-12-07T20:56:30+00:00"
+},
+{
+"citta": "Bucarest",
+"dest": "OTP",
+"paese": "Romania",
+"dep": "2027-01-01",
+"ret": "2027-01-03",
+"prezzo": 203.0,
+"dep_apt": "CIA",
+"ret_apt": "CIA",
+"durata_min": 125,
+"scali": 0,
+"tipo": "Ponte (Ven festivo)",
+"visto": "2026-12-11T00:30:51+00:00"
 },
 {
 "citta": "Spalato",
@@ -8402,18 +8920,32 @@
 "visto": "2026-12-05T16:29:49+00:00"
 },
 {
-"citta": "Praga",
-"dest": "PRG",
-"paese": "Cechia",
+"citta": "Bratislava",
+"dest": "BTS",
+"paese": "Slovacchia",
 "dep": "2027-01-01",
 "ret": "2027-01-03",
 "prezzo": 209.0,
 "dep_apt": "CIA",
 "ret_apt": "CIA",
-"durata_min": 110,
+"durata_min": 95,
 "scali": 0,
 "tipo": "Ponte (Ven festivo)",
-"visto": "2026-12-09T22:40:25+00:00"
+"visto": "2026-12-11T00:30:51+00:00"
+},
+{
+"citta": "Amsterdam",
+"dest": "AMS",
+"paese": "Paesi Bassi",
+"dep": "2027-03-27",
+"ret": "2027-03-28",
+"prezzo": 209.0,
+"dep_apt": "FCO",
+"ret_apt": "FCO",
+"durata_min": 155,
+"scali": 0,
+"tipo": "Weekend (Sab-Dom)",
+"visto": "2026-12-11T00:30:51+00:00"
 },
 {
 "citta": "Dublino",
@@ -8472,6 +9004,20 @@
 "visto": "2026-12-08T19:41:49+00:00"
 },
 {
+"citta": "Aix-en-Provence",
+"dest": "MRS",
+"paese": "Francia",
+"dep": "2027-01-01",
+"ret": "2027-01-03",
+"prezzo": 211.0,
+"dep_apt": "CIA",
+"ret_apt": "CIA",
+"durata_min": 85,
+"scali": 0,
+"tipo": "Ponte (Ven festivo)",
+"visto": "2026-12-11T00:30:51+00:00"
+},
+{
 "citta": "Istanbul",
 "dest": "IST",
 "paese": "Turchia",
@@ -8484,20 +9030,6 @@
 "scali": 1,
 "tipo": "Weekend (Sab-Dom)",
 "visto": "2026-12-07T20:56:30+00:00"
-},
-{
-"citta": "Francoforte sul Meno",
-"dest": "FRA",
-"paese": "Germania",
-"dep": "2027-01-01",
-"ret": "2027-01-03",
-"prezzo": 212.0,
-"dep_apt": "FCO",
-"ret_apt": "FCO",
-"durata_min": 120,
-"scali": 0,
-"tipo": "Ponte (Ven festivo)",
-"visto": "2026-12-09T22:40:25+00:00"
 },
 {
 "citta": "Istanbul",
@@ -8556,20 +9088,6 @@
 "visto": "2026-12-05T16:29:49+00:00"
 },
 {
-"citta": "Aix-en-Provence",
-"dest": "MRS",
-"paese": "Francia",
-"dep": "2027-01-01",
-"ret": "2027-01-03",
-"prezzo": 214.0,
-"dep_apt": "CIA",
-"ret_apt": "CIA",
-"durata_min": 85,
-"scali": 0,
-"tipo": "Ponte (Ven festivo)",
-"visto": "2026-12-09T22:40:25+00:00"
-},
-{
 "citta": "Strasburgo",
 "dest": "SXB",
 "paese": "Francia",
@@ -8582,6 +9100,20 @@
 "scali": 2,
 "tipo": "Weekend (Ven-Dom)",
 "visto": "2026-12-06T16:30:58+00:00"
+},
+{
+"citta": "Francoforte sul Meno",
+"dest": "FRA",
+"paese": "Germania",
+"dep": "2027-01-01",
+"ret": "2027-01-03",
+"prezzo": 215.0,
+"dep_apt": "FCO",
+"ret_apt": "FCO",
+"durata_min": 120,
+"scali": 0,
+"tipo": "Ponte (Ven festivo)",
+"visto": "2026-12-11T00:30:51+00:00"
 },
 {
 "citta": "Siviglia",
@@ -8609,21 +9141,21 @@
 "durata_min": 75,
 "scali": 0,
 "tipo": "Ponte (Ven festivo)",
-"visto": "2026-12-09T22:40:25+00:00"
+"visto": "2026-12-11T00:30:51+00:00"
 },
 {
-"citta": "Londra",
-"dest": "LTN",
-"paese": "Regno Unito",
+"citta": "Valencia",
+"dest": "VLC",
+"paese": "Spagna",
 "dep": "2027-01-01",
 "ret": "2027-01-03",
-"prezzo": 220.0,
+"prezzo": 219.0,
 "dep_apt": "FCO",
 "ret_apt": "FCO",
-"durata_min": 170,
+"durata_min": 125,
 "scali": 0,
 "tipo": "Ponte (Ven festivo)",
-"visto": "2026-12-09T22:40:25+00:00"
+"visto": "2026-12-11T00:30:51+00:00"
 },
 {
 "citta": "Manchester",
@@ -8638,6 +9170,20 @@
 "scali": 1,
 "tipo": "Weekend (Sab-Dom)",
 "visto": "2026-12-09T22:40:25+00:00"
+},
+{
+"citta": "Londra",
+"dest": "LTN",
+"paese": "Regno Unito",
+"dep": "2027-01-01",
+"ret": "2027-01-03",
+"prezzo": 221.0,
+"dep_apt": "FCO",
+"ret_apt": "FCO",
+"durata_min": 170,
+"scali": 0,
+"tipo": "Ponte (Ven festivo)",
+"visto": "2026-12-11T00:30:51+00:00"
 },
 {
 "citta": "Bath",
@@ -8668,6 +9214,20 @@
 "visto": "2026-12-08T19:41:49+00:00"
 },
 {
+"citta": "Siviglia",
+"dest": "SVQ",
+"paese": "Spagna",
+"dep": "2027-01-01",
+"ret": "2027-01-03",
+"prezzo": 225.0,
+"dep_apt": "FCO",
+"ret_apt": "FCO",
+"durata_min": 165,
+"scali": 0,
+"tipo": "Ponte (Ven festivo)",
+"visto": "2026-12-11T00:30:51+00:00"
+},
+{
 "citta": "Manchester",
 "dest": "MAN",
 "paese": "Regno Unito",
@@ -8680,6 +9240,20 @@
 "scali": 1,
 "tipo": "Weekend (Sab-Dom)",
 "visto": "2026-12-05T16:29:49+00:00"
+},
+{
+"citta": "Londra",
+"dest": "STN",
+"paese": "Regno Unito",
+"dep": "2027-01-01",
+"ret": "2027-01-03",
+"prezzo": 226.0,
+"dep_apt": "CIA",
+"ret_apt": "CIA",
+"durata_min": 160,
+"scali": 0,
+"tipo": "Ponte (Ven festivo)",
+"visto": "2026-12-11T00:30:51+00:00"
 },
 {
 "citta": "Amsterdam",
@@ -8724,20 +9298,6 @@
 "visto": "2026-11-29T16:26:36+00:00"
 },
 {
-"citta": "Berlino",
-"dest": "BER",
-"paese": "Germania",
-"dep": "2027-01-01",
-"ret": "2027-01-03",
-"prezzo": 228.0,
-"dep_apt": "FCO",
-"ret_apt": "FCO",
-"durata_min": 135,
-"scali": 0,
-"tipo": "Ponte (Ven festivo)",
-"visto": "2026-12-09T22:40:25+00:00"
-},
-{
 "citta": "Salisburgo",
 "dest": "ZSB",
 "paese": "Austria",
@@ -8750,6 +9310,34 @@
 "scali": 3,
 "tipo": "Ponte (Ven-Lun festivo)",
 "visto": "2026-12-05T16:29:49+00:00"
+},
+{
+"citta": "Istanbul",
+"dest": "IST",
+"paese": "Turchia",
+"dep": "2027-03-27",
+"ret": "2027-03-28",
+"prezzo": 228.0,
+"dep_apt": "FCO",
+"ret_apt": "FCO",
+"durata_min": 330,
+"scali": 1,
+"tipo": "Weekend (Sab-Dom)",
+"visto": "2026-12-11T00:30:51+00:00"
+},
+{
+"citta": "Regione di Bruxelles-Capitale",
+"dest": "CRL",
+"paese": "Belgio",
+"dep": "2027-01-01",
+"ret": "2027-01-03",
+"prezzo": 229.0,
+"dep_apt": "CIA",
+"ret_apt": "CIA",
+"durata_min": 130,
+"scali": 0,
+"tipo": "Ponte (Ven festivo)",
+"visto": "2026-12-11T00:30:51+00:00"
 },
 {
 "citta": "Santorini",
@@ -8766,6 +9354,20 @@
 "visto": "2026-11-29T16:26:36+00:00"
 },
 {
+"citta": "Berlino",
+"dest": "BER",
+"paese": "Germania",
+"dep": "2027-01-01",
+"ret": "2027-01-03",
+"prezzo": 230.0,
+"dep_apt": "FCO",
+"ret_apt": "FCO",
+"durata_min": 135,
+"scali": 0,
+"tipo": "Ponte (Ven festivo)",
+"visto": "2026-12-11T00:30:51+00:00"
+},
+{
 "citta": "Colonia",
 "dest": "CGN",
 "paese": "Germania",
@@ -8778,20 +9380,6 @@
 "scali": 0,
 "tipo": "Ponte (Ven festivo)",
 "visto": "2026-12-03T09:18:37+00:00"
-},
-{
-"citta": "Regione di Bruxelles-Capitale",
-"dest": "CRL",
-"paese": "Belgio",
-"dep": "2027-01-01",
-"ret": "2027-01-03",
-"prezzo": 230.0,
-"dep_apt": "CIA",
-"ret_apt": "CIA",
-"durata_min": 130,
-"scali": 0,
-"tipo": "Ponte (Ven festivo)",
-"visto": "2026-12-09T22:40:25+00:00"
 },
 {
 "citta": "Istanbul",
@@ -8889,7 +9477,7 @@
 "durata_min": 175,
 "scali": 0,
 "tipo": "Ponte (Ven festivo)",
-"visto": "2026-12-09T22:40:25+00:00"
+"visto": "2026-12-11T00:30:51+00:00"
 },
 {
 "citta": "Bath",
@@ -8906,18 +9494,18 @@
 "visto": "2026-12-09T22:40:25+00:00"
 },
 {
-"citta": "Siviglia",
-"dest": "SVQ",
-"paese": "Spagna",
+"citta": "Porto",
+"dest": "OPO",
+"paese": "Portogallo",
 "dep": "2027-01-01",
 "ret": "2027-01-03",
 "prezzo": 235.0,
 "dep_apt": "FCO",
 "ret_apt": "FCO",
-"durata_min": 170,
-"scali": 0,
+"durata_min": 800,
+"scali": 1,
 "tipo": "Ponte (Ven festivo)",
-"visto": "2026-12-09T22:40:25+00:00"
+"visto": "2026-12-11T00:30:51+00:00"
 },
 {
 "citta": "Spalato",
@@ -8959,7 +9547,7 @@
 "durata_min": 300,
 "scali": 1,
 "tipo": "Ponte (Ven festivo)",
-"visto": "2026-12-09T22:40:25+00:00"
+"visto": "2026-12-11T00:30:51+00:00"
 },
 {
 "citta": "Cork",
@@ -9002,20 +9590,6 @@
 "scali": 1,
 "tipo": "Weekend (Sab-Dom)",
 "visto": "2026-12-05T16:29:49+00:00"
-},
-{
-"citta": "Spalato",
-"dest": "SPU",
-"paese": "Croazia",
-"dep": "2027-01-01",
-"ret": "2027-01-03",
-"prezzo": 239.0,
-"dep_apt": "FCO",
-"ret_apt": "FCO",
-"durata_min": 310,
-"scali": 1,
-"tipo": "Ponte (Ven festivo)",
-"visto": "2026-12-09T22:40:25+00:00"
 },
 {
 "citta": "Kayseri",
@@ -9102,6 +9676,20 @@
 "visto": "2026-12-08T19:41:49+00:00"
 },
 {
+"citta": "Parigi",
+"dest": "CDG",
+"paese": "Francia",
+"dep": "2027-01-01",
+"ret": "2027-01-03",
+"prezzo": 242.0,
+"dep_apt": "FCO",
+"ret_apt": "FCO",
+"durata_min": 560,
+"scali": 1,
+"tipo": "Ponte (Ven festivo)",
+"visto": "2026-12-11T00:30:51+00:00"
+},
+{
 "citta": "Santorini",
 "dest": "JTR",
 "paese": "Grecia",
@@ -9172,18 +9760,32 @@
 "visto": "2026-12-07T20:56:30+00:00"
 },
 {
+"citta": "Spalato",
+"dest": "SPU",
+"paese": "Croazia",
+"dep": "2027-01-01",
+"ret": "2027-01-03",
+"prezzo": 248.0,
+"dep_apt": "FCO",
+"ret_apt": "FCO",
+"durata_min": 310,
+"scali": 1,
+"tipo": "Ponte (Ven festivo)",
+"visto": "2026-12-11T00:30:51+00:00"
+},
+{
 "citta": "Amsterdam",
 "dest": "AMS",
 "paese": "Paesi Bassi",
 "dep": "2027-01-01",
 "ret": "2027-01-03",
-"prezzo": 247.0,
+"prezzo": 248.0,
 "dep_apt": "FCO",
 "ret_apt": "FCO",
 "durata_min": 150,
 "scali": 0,
 "tipo": "Ponte (Ven festivo)",
-"visto": "2026-12-09T22:40:25+00:00"
+"visto": "2026-12-11T00:30:51+00:00"
 },
 {
 "citta": "Istanbul",
